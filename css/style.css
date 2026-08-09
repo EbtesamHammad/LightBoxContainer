@@ -1,0 +1,22 @@
+.caption{
+    width: 80%;
+    left: 10%;
+    bottom: 30px;
+    text-align: center;
+    background-color:bisque;
+    padding: 5px;
+    
+}
+
+.lightBox{
+    width: 50%;
+    height: 75vh;
+    background-image: url('../images/work-1.jpg');
+    background-position: center;
+    background-size: cover;
+}
+i{
+    margin: 20px;
+    color:cadetblue;
+    font-size: 24px;
+}
